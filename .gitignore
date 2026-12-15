@@ -1,0 +1,33 @@
+# Python / venv
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Frontend build & dependencies
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# Raw datasets & processed artifacts
+data/raw/
+data/processed/
+
+# Trained model binaries
+models/*.joblib
+
+# Local SQLite database
+*.db
+*.sqlite3
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

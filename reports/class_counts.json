@@ -1,0 +1,36 @@
+{
+  "data_source": "synthetic",
+  "notice": "Synthetic demo data, not real network traffic",
+  "full": {
+    "BENIGN": 10000,
+    "DoS": 5000,
+    "DDoS": 5000,
+    "PortScan": 4000,
+    "Brute Force": 3000,
+    "Web Attack": 3000
+  },
+  "train": {
+    "BENIGN": 7000,
+    "DDoS": 3500,
+    "DoS": 3500,
+    "PortScan": 2800,
+    "Web Attack": 2100,
+    "Brute Force": 2100
+  },
+  "val": {
+    "BENIGN": 1500,
+    "DDoS": 750,
+    "DoS": 750,
+    "PortScan": 600,
+    "Web Attack": 450,
+    "Brute Force": 450
+  },
+  "test": {
+    "BENIGN": 1500,
+    "DDoS": 750,
+    "DoS": 750,
+    "PortScan": 600,
+    "Web Attack": 450,
+    "Brute Force": 450
+  }
+}
